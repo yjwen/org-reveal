@@ -1459,8 +1459,8 @@ info is a plist holding export options."
    "</div>\n"
    (org-reveal--build-pre/postamble 'epilogue info)
    "</div>\n"
-   (org-reveal--build-pre/postamble 'postamble info)
    (org-reveal-scripts info)
+   (org-reveal--build-pre/postamble 'postamble info)
    "</body>
 </html>\n"))
 
