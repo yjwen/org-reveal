@@ -324,8 +324,9 @@ Example:
   :type 'alist)
 
 (defcustom org-reveal-single-file nil
-  "Export presentation into one single HTML file, which embedded
-  JS scripts and pictures."
+  "When non-nil, embed local images and Reveal.js scripts in the HTML file.
+This requires a local copy of Reveal.js.  Remote images remain linked
+and require a network connection."
   :group 'org-export-reveal
   :type 'boolean)
 
